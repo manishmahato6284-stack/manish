@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ace Mart | Cart</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero-header page-hero">
+      <div class="hero-wall"></div>
+      <div class="topbar container">
+        <div class="brand">Ace Mart</div>
+        <nav class="nav-menu">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="about.html">About</a>
+        </nav>
+        <div class="top-actions">
+          <button class="btn-outline">Sign In</button>
+        </div>
+      </div>
+      <section class="hero-content container fade-up">
+        <div class="page-copy">
+          <p class="eyebrow">Your order</p>
+          <h1>Review what’s in your cart</h1>
+          <p class="hero-text">Approve your items, adjust your quantities, and complete checkout with confidence. Every order includes secure payment and fast delivery.</p>
+          <div class="hero-cta">
+            <a class="btn-primary" href="#order-summary">Checkout</a>
+            <a class="btn-link" href="products.html">Continue shopping</a>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main class="container fade-up">
+      <section class="cart-page">
+        <div class="cart-list">
+          <div class="section-header">
+            <p class="section-label">Shopping cart</p>
+            <h2>Items ready for checkout</h2>
+          </div>
+          <div class="cart-card hover-card">
+            <div class="cart-item">
+              <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=250&q=80" alt="Wireless earbuds" />
+              <div>
+                <h3>True Wireless Earbuds</h3>
+                <p class="muted-text">Noise cancellation, premium audio</p>
+                <span class="price">$119</span>
+              </div>
+              <div class="quantity-control">
+                <button>-</button>
+                <span>1</span>
+                <button>+</button>
+              </div>
+            </div>
+          </div>
+          <div class="cart-card hover-card">
+            <div class="cart-item">
+              <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=250&q=80" alt="Smart watch" />
+              <div>
+                <h3>Smart Watch Pro</h3>
+                <p class="muted-text">Health tracking and sleek design</p>
+                <span class="price">$249</span>
+              </div>
+              <div class="quantity-control">
+                <button>-</button>
+                <span>1</span>
+                <button>+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="summary-card hover-card" id="order-summary">
+          <p class="section-label">Order summary</p>
+          <h2>Your total</h2>
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span>$368</span>
+          </div>
+          <div class="summary-row">
+            <span>Shipping</span>
+            <span>$15</span>
+          </div>
+          <div class="summary-row total">
+            <span>Total</span>
+            <span>$383</span>
+          </div>
+          <button class="btn-primary">Proceed to Checkout</button>
+          <p class="muted-text">Free shipping on orders over $75. Secure payments and easy returns.</p>
+        </aside>
+      </section>
+
+      <section class="section-banner fade-up">
+        <div class="section-header">
+          <p class="section-label">You may also like</p>
+          <h2>Recommended products for you</h2>
+        </div>
+        <div class="product-grid">
+          <article class="product-card hover-card">
+            <img src="https://images.unsplash.com/photo-1542293787938-c9e299b880c4?auto=format&fit=crop&w=700&q=80" alt="Travel backpack" />
+            <div class="product-details">
+              <span class="badge">New</span>
+              <h3>Travel Backpack</h3>
+              <span class="price">$89</span>
+            </div>
+          </article>
+          <article class="product-card hover-card">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80" alt="Sneakers" />
+            <div class="product-details">
+              <span class="badge">Trending</span>
+              <h3>Performance Sneakers</h3>
+              <span class="price">$129</span>
+            </div>
+          </article>
+          <article class="product-card hover-card">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=700&q=80" alt="Desk lamp" />
+            <div class="product-details">
+              <span class="badge">Popular</span>
+              <h3>Ambient Desk Lamp</h3>
+              <span class="price">$74</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer" class="footer">
+      <div class="footer-inner container">
+        <div>
+          <h2>Ace Mart</h2>
+          <p>Elevate your shopping with trusted products, premium support, and fast delivery.</p>
+        </div>
+        <div class="footer-links">
+          <div>
+            <h3>Shop</h3>
+            <a href="index.html#collections">Collections</a>
+            <a href="products.html">Products</a>
+          </div>
+          <div>
+            <h3>Company</h3>
+            <a href="about.html">About</a>
+            <a href="index.html#footer">Contact</a>
+          </div>
+        </div>
+      </div>
+      <p class="footer-note">© 2026 Ace Mart. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
